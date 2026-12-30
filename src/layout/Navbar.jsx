@@ -1,4 +1,3 @@
-import { Button } from "@/components/Button";
 import { Menu, Moon, Sun, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useTheme } from "@/hooks/useTheme.js";
@@ -7,8 +6,7 @@ const navLinks = [
   { href: "#about", label: "About" },
   { href: "#projects", label: "Projects" },
   { href: "#experience", label: "Experience" },
-  { href: "#services", label: "Services" },
-  { href: "#testimonials", label: "Testimonials" },
+  { href: "#skills", label: "Skills" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -68,11 +66,13 @@ export const Navbar = () => {
             {isDark ? <Sun size={18} /> : <Moon size={18} />}
           </button>
 
-          <a href="#contact"><Button size="sm">Contact Me</Button></a>
+          <a href="#contact" className="rounded-full bg-primary px-4 py-2 text-sm font-medium text-primary-foreground">Contact Me</a>
         </div>
 
         {/* Mobile Menu Button */}
         <button
+          aria-label={isMobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+          aria-expanded={isMobileMenuOpen}
           className="md:hidden p-2 text-foreground cursor-pointer"
           onClick={() => setIsMobileMenuOpen((prev) => !prev)}
         >
@@ -103,7 +103,7 @@ export const Navbar = () => {
               >
                 {isDark ? <Sun size={20} /> : <Moon size={20} />}
               </button>
-              <a href="#contact" className="flex-1" onClick={() => setIsMobileMenuOpen(false)}><Button className="w-full">Contact Me</Button></a>
+              <a href="#contact" className="flex-1 rounded-full bg-primary px-4 py-3 text-center font-medium text-primary-foreground" onClick={() => setIsMobileMenuOpen(false)}>Contact Me</a>
             </div>
           </div>
         </div>

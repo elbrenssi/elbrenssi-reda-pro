@@ -4,7 +4,6 @@ import { About } from "@/sections/About";
 import { Projects } from "@/sections/Projects";
 import { Experience } from "@/sections/Experience";
 import { Services } from "@/sections/Services";
-import { Testimonials } from "@/sections/Testimonials";
 import { Contact } from "@/sections/Contact";
 
 function App() {
@@ -17,7 +16,6 @@ function App() {
         <Projects />
         <Experience />
         <Services />
-        <Testimonials />
         <Contact />
       </main>
     </div>
